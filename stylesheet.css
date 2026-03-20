@@ -1,0 +1,101 @@
+@charset "UTF-8";
+/* CSS Document */
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	color: #333333;
+	background-color: #ffffff
+}
+
+a:link {
+	color: #999999;
+}
+
+a:visited {
+	color: #666666;
+}
+
+#bio {
+	width: 80%;
+	margin: 0 auto;
+	text-align: left;
+	padding: 15px 15px 15px 15px;
+}
+
+#cv {
+	width: 80%;
+	margin: 0 auto;
+	text-align: left;
+	padding: 5px 15px 15px 15px;
+}
+
+#text {
+	width: 60%;
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	margin: auto;
+	padding-top: 75px;
+	line-height: 125%;
+	text-align: center;
+	vertical-align: middle;
+}
+
+.columnmenu {
+	float: left;
+	width: 235px;
+	text-align: left;
+	padding: 15px 15px 15px 15px;
+	display: inline;
+	border-left: thin #000;
+}
+
+.columncv {
+	float: left;
+	width: 500px;
+	text-align: left;
+	padding: 15px 15px 15px 15px;
+}
+
+li3 {
+	display: block;
+	margin-left: 25px;
+}
+
+h1, h1a, h2, h3, h4 {
+	display: inline;
+}
+
+
+h1 {
+	font-size: medium;
+	font-weight: bolder;
+}
+
+h1a {
+	font-size: medium;
+	font-weight: normal;
+}
+
+h2 {
+	font-size: medium;
+	font-weight: bolder;
+}
+
+h3 {
+	font-size: smaller;
+	font-weight: lighter;
+}
+
+h3a {
+	font-size: smaller;
+	font-weight: bolder;
+}
+
+h4 {
+	font-size: smaller;
+	font-weight: lighter;
+	font-style: italic;
+}
